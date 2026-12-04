@@ -1,0 +1,10 @@
+# caso: Café Andino S.R.L. (Sucre)
+# origen: Ejemplo ficticio
+# unidad: miles de Bs
+# descripcion_pago: ganancia neta a 3 años
+# alpha_hurwicz: 0.6
+alternativa,Pesimista,Base,Optimista
+probabilidad,0.30,0.50,0.20
+A1 · Sucursal grande,-400,300,900
+A2 · Sucursal pequeña,-100,250,500
+A3 · No abrir (delivery),50,120,200
