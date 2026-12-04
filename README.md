@@ -31,7 +31,8 @@ Haz clic en **Ver presentación** para abrir el PDF de la clase (se abre en GitH
 
 - Sesión 0 — Introducción al módulo: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s00/Modulo504_Sesion0_Introduccion.pdf)
 - Sesión 1 — Decisiones bajo incertidumbre: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s01/Modulo504_Sesion1_Decisiones_incertidumbre.pdf)
-- Sesiones 2 a 8: *Próximamente*
+- Sesión 2 — Árboles de decisión: *Próximamente* (el notebook y los datos ya están publicados)
+- Sesiones 3 a 8: *Próximamente*
 
 También puedes entrar a la carpeta [`slides/`](slides/).
 
@@ -47,7 +48,18 @@ Un *notebook* es un cuaderno de práctica: combina explicaciones y espacio para 
 - Ficha de la sesión: [sesiones/s01.md](sesiones/s01.md)
 - Datos del caso (se pueden abrir en Excel): [datasets/s01_cafe_andino.csv](datasets/s01_cafe_andino.csv)
 
-### Sesiones 2 a 8
+### Sesión 2 — Árboles de decisión
+
+[![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UCB-ComputerScience/diplomado-504-alumnos/blob/main/notebooks/s02/S2_Arboles_decision_ALUMNO.ipynb)
+
+Esta plantilla reúne dos herramientas: una **calculadora de árbol de decisión** (tú escribes las alternativas, lo incierto y los pagos) y una herramienta para **clasificar proveedores o clientes** con un árbol aprendido de datos pasados.
+
+- Presentación: *Próximamente*
+- Ficha de la sesión: [sesiones/s02.md](sesiones/s02.md)
+- Datos de proveedores (se pueden abrir en Excel): [datasets/s02_proveedores.csv](datasets/s02_proveedores.csv)
+- Árbol del caso (se puede abrir en Excel): [datasets/s02_dulceria_arbol.csv](datasets/s02_dulceria_arbol.csv)
+
+### Sesiones 3 a 8
 
 *Próximamente.* Cuando se publiquen, aquí aparecerá el botón para abrir cada notebook en Google Colab y el enlace a su presentación.
 
@@ -93,4 +105,4 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Abre, por ejemplo, `notebooks/s01/S1_Decisiones_incertidumbre_ALUMNO.ipynb`. En Colab los paquetes principales ya vienen instalados; el propio notebook instala lo que falte.
+Abre, por ejemplo, `notebooks/s01/S1_Decisiones_incertidumbre_ALUMNO.ipynb` o `notebooks/s02/S2_Arboles_decision_ALUMNO.ipynb`. En Colab los paquetes principales ya vienen instalados; el propio notebook instala lo que falte.
