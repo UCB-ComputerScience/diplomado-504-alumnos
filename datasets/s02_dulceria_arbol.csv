@@ -1,0 +1,21 @@
+# caso: Dulcería Andina S.R.L. (Sucre) — elegir proveedor de cacao
+# origen: Ejemplo ficticio
+# unidad: miles de Bs
+# descripcion_pago: ganancia neta anual
+# evento_clave: Disrupción
+# nota: tipos de nodo: decision (tú eliges), azar (lo decide el entorno), final (aquí termina el camino y se anota el pago). Las probabilidades de las ramas que salen de un nodo de azar suman 1.
+nodo,tipo,viene_de,rama,probabilidad,pago
+D1,decision,,Elegir proveedor de cacao,,
+A,azar,D1,A · Cooperativa local Alto Beni,,
+A1,final,A,Normal,0.70,620
+D2,decision,A,Disrupción,0.30,
+D2a,final,D2,Compra de emergencia,,220
+D2b,azar,D2,Esperar,,
+D2b1,final,D2b,Se normaliza,0.40,400
+D2b2,final,D2b,No se normaliza,0.60,50
+B,azar,D1,B · Importadora Andes,,
+B1,final,B,Normal,0.70,500
+B2,final,B,Disrupción,0.30,380
+C,azar,D1,C · Contrato mixto 60/40,,
+C1,final,C,Normal,0.70,560
+C2,final,C,Disrupción,0.30,330
