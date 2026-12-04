@@ -1,7 +1,7 @@
 # Entrega 2 — Modelo predictivo y dashboard
 
 **Ponderación:** 30 % de la nota del módulo  
-**Fecha de entrega:** lunes 14 de septiembre de 2026 (Sesión 7)  
+**Fecha de entrega:** lunes 25 de enero de 2027 (Sesión 7)  
 **Fuente:** Programa del Módulo 504, plan de sesiones y sección 7.
 
 ## Qué se pide (versión preliminar)

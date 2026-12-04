@@ -1,7 +1,7 @@
 # Rúbrica — Entrega 1 (Análisis de riesgo)
 
 **Ponderación:** 20 % de la nota del módulo  
-**Fecha de entrega:** jueves 3 de septiembre de 2026 (Sesión 4)
+**Fecha de entrega:** jueves 14 de enero de 2027 (Sesión 4)
 
 La rúbrica detallada (criterios, niveles de desempeño y puntajes) se publicará aquí junto con el enunciado completo.
 

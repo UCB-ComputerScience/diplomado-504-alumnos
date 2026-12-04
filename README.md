@@ -7,21 +7,21 @@ Universidad Católica Boliviana “San Pablo” · Unidad Académica Sucre
 
 Bienvenido o bienvenida. Aquí está el material de la clase: las presentaciones en PDF y los cuadernos de práctica. No hace falta instalar programas en tu computador ni saber de GitHub o de Python para empezar: las presentaciones se abren en el navegador y los cuadernos se pueden usar en Google Colab, con tu cuenta de Google.
 
-El módulo se cursa del **24 de agosto al 18 de septiembre de 2026**, en ocho sesiones de tres horas (dos días por semana), más una introducción breve (Sesión 0) al inicio de la primera clase.
+El módulo se cursa del **4 al 29 de enero de 2027**, en ocho sesiones de tres horas (dos días por semana), más una introducción breve (Sesión 0) al inicio de la primera clase.
 
 ## Calendario
 
 | Sesión | Fecha | Tema | Evaluación |
 | :--- | :--- | :--- | :--- |
 | 0 | Al inicio de la Sesión 1 | Introducción al módulo | — |
-| 1 | Lunes 24/08/2026 | Decisiones bajo incertidumbre y el rol del dato | — |
-| 2 | Jueves 27/08/2026 | Árboles de decisión | — |
-| 3 | Lunes 31/08/2026 | Simulación de Monte Carlo | — |
-| 4 | Jueves 03/09/2026 | Modelos supervisados | Entrega 1 (20 %) |
-| 5 | Lunes 07/09/2026 | Modelos predictivos | — |
-| 6 | Jueves 10/09/2026 | Optimización | — |
-| 7 | Lunes 14/09/2026 | KPIs y dashboards | Entrega 2 (30 %) |
-| 8 | Viernes 18/09/2026 | Taller integrador y ética | Proyecto final (50 %) |
+| 1 | Lunes 04/01/2027 | Decisiones bajo incertidumbre y el rol del dato | — |
+| 2 | Jueves 07/01/2027 | Árboles de decisión | — |
+| 3 | Lunes 11/01/2027 | Simulación de Monte Carlo | — |
+| 4 | Jueves 14/01/2027 | Modelos supervisados | Entrega 1 (20 %) |
+| 5 | Lunes 18/01/2027 | Modelos predictivos | — |
+| 6 | Jueves 21/01/2027 | Optimización | — |
+| 7 | Lunes 25/01/2027 | KPIs y dashboards | Entrega 2 (30 %) |
+| 8 | Viernes 29/01/2027 | Taller integrador y ética | Proyecto final (50 %) |
 
 Las sesiones que todavía no tienen material publicado aparecen más abajo como *Próximamente*.
 
@@ -69,9 +69,9 @@ No hay exámenes teóricos. La nota se arma con tres trabajos. La nota mínima d
 
 | Trabajo | Ponderación | Fecha |
 | :--- | ---: | :--- |
-| Entrega 1: Análisis de riesgo | 20 % | Jueves 3 de septiembre de 2026 (Sesión 4) |
-| Entrega 2: Modelo predictivo y dashboard | 30 % | Lunes 14 de septiembre de 2026 (Sesión 7) |
-| Proyecto integrador final | 50 % | Viernes 18 de septiembre de 2026 (Sesión 8) |
+| Entrega 1: Análisis de riesgo | 20 % | Jueves 14 de enero de 2027 (Sesión 4) |
+| Entrega 2: Modelo predictivo y dashboard | 30 % | Lunes 25 de enero de 2027 (Sesión 7) |
+| Proyecto integrador final | 50 % | Viernes 29 de enero de 2027 (Sesión 8) |
 
 Los enunciados y las rúbricas (por ahora en versión preliminar) están en la carpeta [`evaluaciones/`](evaluaciones/).
 

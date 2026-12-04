@@ -1,7 +1,7 @@
 # Entrega 1 — Análisis de riesgo
 
 **Ponderación:** 20 % de la nota del módulo  
-**Fecha de entrega:** jueves 3 de septiembre de 2026 (Sesión 4)  
+**Fecha de entrega:** jueves 14 de enero de 2027 (Sesión 4)  
 **Fuente:** Programa del Módulo 504, plan de sesiones y sección 7.
 
 ## Qué se pide (versión preliminar)

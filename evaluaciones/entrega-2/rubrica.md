@@ -1,7 +1,7 @@
 # Rúbrica — Entrega 2 (Modelo predictivo y dashboard)
 
 **Ponderación:** 30 % de la nota del módulo  
-**Fecha de entrega:** lunes 14 de septiembre de 2026 (Sesión 7)
+**Fecha de entrega:** lunes 25 de enero de 2027 (Sesión 7)
 
 La rúbrica detallada se publicará aquí junto con el enunciado completo.
 

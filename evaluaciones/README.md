@@ -4,9 +4,9 @@ La evaluación es continua y se basa en proyectos aplicados; no hay exámenes te
 
 | Instrumento | Ponderación | Fecha (sesión) | Carpeta |
 | :--- | ---: | :--- | :--- |
-| Entrega 1: Análisis de riesgo | 20 % | Jueves 3 de septiembre de 2026 (Sesión 4) | [entrega-1/](entrega-1/) |
-| Entrega 2: Modelo predictivo + dashboard | 30 % | Lunes 14 de septiembre de 2026 (Sesión 7) | [entrega-2/](entrega-2/) |
-| Proyecto integrador final | 50 % | Viernes 18 de septiembre de 2026 (Sesión 8) | [proyecto-final/](proyecto-final/) |
+| Entrega 1: Análisis de riesgo | 20 % | Jueves 14 de enero de 2027 (Sesión 4) | [entrega-1/](entrega-1/) |
+| Entrega 2: Modelo predictivo + dashboard | 30 % | Lunes 25 de enero de 2027 (Sesión 7) | [entrega-2/](entrega-2/) |
+| Proyecto integrador final | 50 % | Viernes 29 de enero de 2027 (Sesión 8) | [proyecto-final/](proyecto-final/) |
 
 En cada carpeta hay un enunciado y una rúbrica (por ahora en versión preliminar). El proyecto final incluye además una carpeta `plantilla/`.
 

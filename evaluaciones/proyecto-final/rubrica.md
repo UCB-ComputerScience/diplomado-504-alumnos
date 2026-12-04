@@ -1,7 +1,7 @@
 # Rúbrica — Proyecto integrador final
 
 **Ponderación:** 50 % de la nota del módulo  
-**Fecha de entrega y presentación:** viernes 18 de septiembre de 2026 (Sesión 8)
+**Fecha de entrega y presentación:** viernes 29 de enero de 2027 (Sesión 8)
 
 La rúbrica detallada se publicará aquí junto con el enunciado completo.
 
