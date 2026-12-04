@@ -31,7 +31,7 @@ Haz clic en **Ver presentación** para abrir el PDF de la clase (se abre en GitH
 
 - Sesión 0 — Introducción al módulo: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s00/Modulo504_Sesion0_Introduccion.pdf)
 - Sesión 1 — Decisiones bajo incertidumbre: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s01/Modulo504_Sesion1_Decisiones_incertidumbre.pdf)
-- Sesión 2 — Árboles de decisión: *Próximamente* (el notebook y los datos ya están publicados)
+- Sesión 2 — Árboles de decisión: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s02/Modulo504_Sesion2_Arboles_decision.pdf)
 - Sesiones 3 a 8: *Próximamente*
 
 También puedes entrar a la carpeta [`slides/`](slides/).
@@ -54,7 +54,7 @@ Un *notebook* es un cuaderno de práctica: combina explicaciones y espacio para 
 
 Esta plantilla reúne dos herramientas: una **calculadora de árbol de decisión** (tú escribes las alternativas, lo incierto y los pagos) y una herramienta para **clasificar proveedores o clientes** con un árbol aprendido de datos pasados.
 
-- Presentación: *Próximamente*
+- Presentación: [Ver presentación](https://github.com/UCB-ComputerScience/diplomado-504-alumnos/blob/main/slides/s02/Modulo504_Sesion2_Arboles_decision.pdf)
 - Ficha de la sesión: [sesiones/s02.md](sesiones/s02.md)
 - Datos de proveedores (se pueden abrir en Excel): [datasets/s02_proveedores.csv](datasets/s02_proveedores.csv)
 - Árbol del caso (se puede abrir en Excel): [datasets/s02_dulceria_arbol.csv](datasets/s02_dulceria_arbol.csv)
