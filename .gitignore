@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artefactos de construcción de diapositivas
+renders/
+preview*
+start.pptx
+
+# Sistema
+.DS_Store
+Thumbs.db
