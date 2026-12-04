@@ -1,8 +1,14 @@
 # caso: Café Andino S.R.L. (Sucre)
 # origen: Ejemplo ficticio
 # unidad: miles de Bs
-# descripcion_pago: ganancia neta a 3 años
+# descripcion_pago: ganancia neta a 3 años (inversión ya descontada)
 # alpha_hurwicz: 0.6
+# horizonte_anios: 3
+# inversion_miles_bs: A1=1200; A2=500; A3=150
+# utilidad_anual_pesimista: 267, 133, 67
+# utilidad_anual_base: 500, 250, 90
+# utilidad_anual_optimista: 700, 333, 117
+# nota: ganancia neta = 3 x utilidad anual - inversion (cifras redondeadas). -400 = perdida de Bs 400.000. El 1,2 millones es el costo de A1, no un tope.
 alternativa,Pesimista,Base,Optimista
 probabilidad,0.30,0.50,0.20
 A1 · Sucursal grande,-400,300,900

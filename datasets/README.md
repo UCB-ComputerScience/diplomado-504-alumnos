@@ -6,7 +6,21 @@ Cada archivo de esta carpeta lleva una nota con su **origen** (por ejemplo, una 
 
 **Origen: Ejemplo ficticio.** Los datos fueron inventados para la clase; no corresponden a una empresa real.
 
-**Caso.** Café Andino S.R.L., una cafetería de especialidad de Sucre, evalúa abrir una sucursal en Santa Cruz de la Sierra. Tiene tres alternativas (sucursal grande, sucursal pequeña o no abrir y quedarse en delivery) y tres escenarios de demanda (pesimista, base y optimista). Los pagos son la ganancia neta a tres años, en miles de bolivianos.
+**Caso.** Café Andino S.R.L., una cafetería de especialidad de Sucre, evalúa abrir una sucursal en Santa Cruz de la Sierra. Tiene tres alternativas (sucursal grande, sucursal pequeña o no abrir y quedarse en delivery) y tres escenarios de demanda (pesimista, base y optimista).
+
+Los pagos son la **ganancia neta a tres años, en miles de bolivianos**, y **ya tienen restada la inversión**. Así, −400 no son 400 bolivianos: son una pérdida de **Bs 400.000**.
+
+**Inversión inicial:** A1 (sucursal grande) Bs 1.200.000; A2 (sucursal pequeña) Bs 500.000; A3 (delivery) Bs 150.000. El 1,2 millones es el costo de abrir A1, no un tope de inversión.
+
+**De dónde salen los números** (cifras redondeadas). Fórmula: ganancia neta a 3 años = 3 × utilidad anual − inversión.
+
+| Alternativa | Inversión (miles de Bs) | Utilidad anual (P / B / O) | Cómo se calcula (ejemplo) | Ganancia neta (P / B / O) |
+| :--- | ---: | :--- | :--- | :--- |
+| A1 · Sucursal grande | 1.200 | 267 / 500 / 700 | 3 × 267 ≈ 800 − 1.200 = −400 | −400 / 300 / 900 |
+| A2 · Sucursal pequeña | 500 | 133 / 250 / 333 | 3 × 133 ≈ 400 − 500 = −100 | −100 / 250 / 500 |
+| A3 · No abrir (delivery) | 150 | 67 / 90 / 117 | 3 × 117 ≈ 350 − 150 = 200 | 50 / 120 / 200 |
+
+En un caso real, la utilidad anual saldría de las ventas (clientes por día × ticket × días abiertos) menos los costos. Las probabilidades saldrían de datos, de un estudio de mercado o del juicio de expertos. Aquí las cifras son un Ejemplo ficticio; la lógica sí se puede reutilizar. El archivo CSV solo trae la matriz de pagos (lo que usan los criterios); este desglose queda documentado aquí y en el notebook.
 
 El notebook de la Sesión 1 carga este archivo por defecto desde el repositorio público de los estudiantes. Si no hay conexión, busca una copia local y, si tampoco está, usa la tabla que viene escrita en el propio notebook.
 
